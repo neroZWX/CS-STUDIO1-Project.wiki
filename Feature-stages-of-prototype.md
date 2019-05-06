@@ -1,4 +1,4 @@
-Because this project is ideally will have lots of functions and features, but at present, this prototype only has basic functions. But after several playtests, although the prototype's function is not very much, there are still many areas to be improved.
+Because this project is ideally will have lots of functions and features, but at present, this prototype only has basic functions. But after several playtests, although the prototype's function is not very much, there are still many aspects to be improved.
 # Alpha
 ### Game login UI
 The game login UI includes a dynamic picture of the game background, animation in the game background, login box (input of account and password), login button, and some clickable function icon, such as golden coin icon, forum icon, etc.
@@ -14,3 +14,4 @@ Virtual joysticks allow the player can control the character movement，These in
 ##### Improved UI and More UIs need to be added, such as UI for role attributes, UI for Inventory and so on.
 ##### Need to add the combat system. game battle levels.Character Combat Animation Effect.
 ##### the Virtual joysticks controller should be triggered anywhere on the screen，not just in the bottom left corner of the screen.
+##### Mapping quality, texture, and lighting effects in-game scenes should be optimized
