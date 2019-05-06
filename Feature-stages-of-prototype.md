@@ -11,5 +11,4 @@ When the player creates a character and enters the game scene, the player can co
 ### Virtual joysticks
 Virtual joysticks allow the player can control the character movement，These include forward, backward, left and right directions and the camera in the game will change direction with the virtual joysticks.
 # Beta
--Improved UI and More UIs need to be added, such as UI for role attributes, UI for Inventory and so on.
--
+Improved UI and More UIs need to be added, such as UI for role attributes, UI for Inventory and so on.
