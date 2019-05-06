@@ -12,7 +12,7 @@ The game is designed to target audiences all over the world who use mobile smart
 Android 
 IOS
 ```
-# Game hardware requirement
+# Device hardware requirement
 Android Recommended configuration：
 ```
 -CPU: Snapdragon 820
