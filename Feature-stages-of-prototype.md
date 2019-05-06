@@ -1,5 +1,5 @@
 Because this project is ideally will have lots of functions and features, but at present, this prototype only has basic functions. But after several playtests, although the prototype's function is not very much, there are still many areas to be improved.
-#Alpha
+# Alpha
 ## Game login UI
 The game login UI includes a dynamic picture of the game background, animation in the game background, login box (input of account and password), login button, and some clickable function icon, such as golden coin icon, forum icon, etc.
 ## Character creation UI
