@@ -10,3 +10,6 @@ The background music of the login interface is different from that of the game s
 When the player creates a character and enters the game scene, the player can control the movement of the character. The character animation includes two states: idle and running. When the player has no control over the character movement, the state of character is "idle", if the player controls the character movement, then the state of character is "Running"
 ### Virtual joysticks
 Virtual joysticks allow the player can control the character movement，These include forward, backward, left and right directions and the camera in the game will change direction with the virtual joysticks.
+# Beta
+-Improved UI and More UIs need to be added, such as UI for role attributes, UI for Inventory and so on.
+-
