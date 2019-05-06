@@ -20,4 +20,6 @@ Android Recommended configuration：
 -RAM: 2GB
 ```
 IOS:
+```
 iPhone 6S and above
+```
